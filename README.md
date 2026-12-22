@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Amir Usman 👋
 
-<!--
-**amir-usman/amir-usman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer from Pakistan building practical AI-powered tools,
+automation workflows, and clean web experiences.
 
-Here are some ideas to get you started:
+### What I work on
+- 🤖 AI applications and LLM-powered workflows
+- 🐍 Python automation, data tools, and scripting
+- 🌐 Web development — HTML, CSS, JavaScript
+- 🎬 Programmatic video creation pipelines (code-driven, narrated explainers)
+- 📊 Market-data research and backtesting with Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+Python · JavaScript · HTML/CSS · Git · REST APIs · FFmpeg · Edge TTS
+
+### Currently
+Building and publishing daily educational content on Python and web
+development, and experimenting with AI-assisted video production.
+
+📫 Open to interesting Python / AI automation projects.
